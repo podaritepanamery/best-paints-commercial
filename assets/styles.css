@@ -1137,7 +1137,9 @@ a.link-arrow:hover, a.link-arrow:active{ color:var(--green-700) !important; }
    ========================================================================== */
 .fab{
   position:fixed; right:clamp(14px,2.2vw,30px); bottom:clamp(14px,2.2vw,30px); z-index:70;
-  display:grid; place-items:center; width:62px; height:62px;
+  /* СКРЫТА на всех страницах: на сайте стоит виджет Calltouch.
+     Вернуть кнопку - заменить display:none на display:grid */
+  display:none; place-items:center; width:62px; height:62px;
   border:0; border-radius:var(--r-pill);
   background:var(--green); color:#fff; cursor:pointer;
   box-shadow:0 10px 30px -8px rgba(68,118,49,.6);
